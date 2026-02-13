@@ -39,6 +39,13 @@ I help organisations design, build, and evolve reliable data platforms that solv
 
 ![Go](https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white)
 
+**[vox](https://github.com/benpops89/vox)**  
+<sub>Build your own privacy-focused, Home Assistant-ready smart speaker.</sub>
+
+![Packer](https://img.shields.io/badge/Packer-623CE4?logo=packer&logoColor=white)
+![Ansible](https://img.shields.io/badge/Ansible-EE0000?logo=ansible&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+
 ### Writing
 📝 [benpoppy.dev](https://benpoppy.dev)
 
