@@ -21,30 +21,31 @@ I help organisations design, build, and evolve reliable data platforms that solv
 
 ### Active projects
 
-**[fizzy-mcp](https://github.com/benpops89/fizzy-mcp)**  
-<sub>Model Context Protocol (MCP) server for the Fizzy Kanban app, enabling LLMs to interact with and manage boards, cards, tags, and workflow steps.</sub>
-
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-
-**[cadet](https://github.com/benpops89/cadet)**  
-<sub>Code-first CAD editor with a live 3D preview, built on CadQuery.</sub>
-
-![Rust](https://img.shields.io/badge/Rust-000000?logo=rust&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=000000)
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=000000)
-
-**[killaq](https://github.com/benpops89/killaq)**  
-<sub>Lightweight Apache Iceberg REST Catalog in Go, designed to provide a simple entry point into Iceberg-based data lakes.</sub>
+**[clack](https://github.com/benpops89/clack)**  
+<sub>Adaptive, Keybr-inspired touch-typing trainer for your terminal. Learns your weakest keys and builds around them.</sub>
 
 ![Go](https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white)
+![Bubble Tea](https://img.shields.io/badge/Bubble%20Tea-FF75B5)
 
-**[vox](https://github.com/benpops89/vox)**  
-<sub>Build your own privacy-focused, Home Assistant-ready smart speaker.</sub>
+**[ferrite](https://github.com/benpops89/ferrite)**  
+<sub>Netlist and parts bin in. Routed, DRC-clean, JLCPCB-ready board out.</sub>
 
-![Packer](https://img.shields.io/badge/Packer-623CE4?logo=packer&logoColor=white)
-![Ansible](https://img.shields.io/badge/Ansible-EE0000?logo=ansible&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?logo=rust&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![KiCad](https://img.shields.io/badge/KiCad-314CB0?logo=kicad&logoColor=white)
+
+**[numbo](https://github.com/benpops89/numbo)**  
+<sub>Desktop 90-ball bingo caller that calls the numbers so you can keep dabbing.</sub>
+
+![Go](https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![Preact](https://img.shields.io/badge/Preact-673AB8?logo=preact&logoColor=white)
+
+**[echo-base](https://github.com/benpops89/echo-base)**  
+<sub>Homelab infrastructure as code — Ansible for host configuration, OpenTofu for the supporting cloud resources.</sub>
+
+![Ansible](https://img.shields.io/badge/Ansible-EE0000?logo=ansible&logoColor=white)
+![OpenTofu](https://img.shields.io/badge/OpenTofu-FFDA18?logo=opentofu&logoColor=000000)
 
 ### Writing
 📝 [benpoppy.dev](https://benpoppy.dev)
